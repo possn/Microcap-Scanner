@@ -33165,7 +33165,13 @@
     "band": "Moderada",
     "state": "RETEST",
     "published": true,
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": 0.19,
+        "max_gain_pct": 0.29,
+        "max_drawdown_pct": 0.0
+      }
+    },
     "entry_price_adjusted": 10.52
   },
   {
@@ -33176,7 +33182,13 @@
     "band": "Moderada",
     "state": "BREAKOUT",
     "published": true,
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": -24.36,
+        "max_gain_pct": 0.96,
+        "max_drawdown_pct": -26.07
+      }
+    },
     "entry_price_adjusted": 10.47
   },
   {
@@ -33187,7 +33199,13 @@
     "band": "Especulativa",
     "state": "RETEST",
     "published": true,
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": 1.16,
+        "max_gain_pct": 3.9,
+        "max_drawdown_pct": 0.7
+      }
+    },
     "entry_price_adjusted": 21.559999
   },
   {
@@ -33198,7 +33216,13 @@
     "band": "Especulativa",
     "state": "RETEST",
     "published": true,
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": -0.14,
+        "max_gain_pct": 0.14,
+        "max_drawdown_pct": -0.14
+      }
+    },
     "entry_price_adjusted": 10.505
   },
   {
@@ -33209,7 +33233,13 @@
     "band": "Especulativa",
     "state": "RETEST",
     "published": true,
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": 0.1,
+        "max_gain_pct": 0.48,
+        "max_drawdown_pct": 0.0
+      }
+    },
     "entry_price_adjusted": 10.35
   },
   {
@@ -33220,7 +33250,13 @@
     "band": "Especulativa",
     "state": "BREAKOUT",
     "published": true,
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": -3.79,
+        "max_gain_pct": 8.12,
+        "max_drawdown_pct": -8.67
+      }
+    },
     "entry_price_adjusted": 8.19
   },
   {
@@ -33231,7 +33267,13 @@
     "band": "Especulativa",
     "state": "RETEST",
     "published": true,
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": -3.1,
+        "max_gain_pct": 1.26,
+        "max_drawdown_pct": -3.97
+      }
+    },
     "entry_price_adjusted": 127.580002
   },
   {
@@ -33242,7 +33284,13 @@
     "band": "Especulativa",
     "state": "BREAKOUT",
     "published": true,
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": 0.71,
+        "max_gain_pct": 1.07,
+        "max_drawdown_pct": -0.18
+      }
+    },
     "entry_price_adjusted": 11.23
   },
   {
@@ -33253,7 +33301,13 @@
     "band": "Especulativa",
     "state": "RETEST",
     "published": true,
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": -3.98,
+        "max_gain_pct": 2.81,
+        "max_drawdown_pct": -5.39
+      }
+    },
     "entry_price_adjusted": 4.27
   },
   {
@@ -33265,7 +33319,13 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": -29.31,
+        "max_gain_pct": 1.15,
+        "max_drawdown_pct": -29.31
+      }
+    },
     "entry_price_adjusted": 3.48
   },
   {
@@ -33277,7 +33337,13 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": -2.45,
+        "max_gain_pct": 5.83,
+        "max_drawdown_pct": -5.67
+      }
+    },
     "entry_price_adjusted": 3.26
   },
   {
@@ -33289,7 +33355,13 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": -7.77,
+        "max_gain_pct": 1.55,
+        "max_drawdown_pct": -8.18
+      }
+    },
     "entry_price_adjusted": 48.630001
   },
   {
@@ -33301,7 +33373,13 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": -8.51,
+        "max_gain_pct": 1.98,
+        "max_drawdown_pct": -8.71
+      }
+    },
     "entry_price_adjusted": 5.05
   },
   {
@@ -33313,7 +33391,13 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": -2.57,
+        "max_gain_pct": 1.85,
+        "max_drawdown_pct": -2.77
+      }
+    },
     "entry_price_adjusted": 161.360001
   },
   {
@@ -33325,7 +33409,13 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": -18.77,
+        "max_gain_pct": 1.15,
+        "max_drawdown_pct": -19.2
+      }
+    },
     "entry_price_adjusted": 3.49
   },
   {
@@ -33337,7 +33427,13 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": 0.89,
+        "max_gain_pct": 6.7,
+        "max_drawdown_pct": -0.67
+      }
+    },
     "entry_price_adjusted": 26.940001
   },
   {
@@ -33349,7 +33445,13 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": 0.25,
+        "max_gain_pct": 3.53,
+        "max_drawdown_pct": -2.43
+      }
+    },
     "entry_price_adjusted": 20.139999
   },
   {
@@ -33361,7 +33463,13 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": -3.12,
+        "max_gain_pct": 2.66,
+        "max_drawdown_pct": -3.3
+      }
+    },
     "entry_price_adjusted": 10.9
   },
   {
@@ -34174,7 +34282,8 @@
     "band": "Moderada",
     "state": "RETEST",
     "published": true,
-    "outcomes": {}
+    "outcomes": {},
+    "entry_price_adjusted": 10.54
   },
   {
     "ticker": "CZR",
@@ -34184,7 +34293,8 @@
     "band": "Moderada",
     "state": "RETEST",
     "published": true,
-    "outcomes": {}
+    "outcomes": {},
+    "entry_price_adjusted": 29.42
   },
   {
     "ticker": "CEPF",
@@ -34194,7 +34304,8 @@
     "band": "Especulativa",
     "state": "RETEST",
     "published": true,
-    "outcomes": {}
+    "outcomes": {},
+    "entry_price_adjusted": 10.36
   },
   {
     "ticker": "MNKD",
@@ -34204,7 +34315,8 @@
     "band": "Especulativa",
     "state": "BREAKOUT",
     "published": true,
-    "outcomes": {}
+    "outcomes": {},
+    "entry_price_adjusted": 4.1
   },
   {
     "ticker": "SBRA",
@@ -34214,7 +34326,8 @@
     "band": "Especulativa",
     "state": "RETEST",
     "published": true,
-    "outcomes": {}
+    "outcomes": {},
+    "entry_price_adjusted": 21.809999
   },
   {
     "ticker": "TUSK",
@@ -34224,7 +34337,8 @@
     "band": "Especulativa",
     "state": "BREAKOUT",
     "published": true,
-    "outcomes": {}
+    "outcomes": {},
+    "entry_price_adjusted": 3.18
   },
   {
     "ticker": "PLBL",
@@ -34234,7 +34348,8 @@
     "band": "Especulativa",
     "state": "BREAKOUT",
     "published": true,
-    "outcomes": {}
+    "outcomes": {},
+    "entry_price_adjusted": 7.88
   },
   {
     "ticker": "MGRC",
@@ -34244,7 +34359,8 @@
     "band": "Especulativa",
     "state": "RETEST",
     "published": true,
-    "outcomes": {}
+    "outcomes": {},
+    "entry_price_adjusted": 123.620003
   },
   {
     "ticker": "PERI",
@@ -34254,7 +34370,8 @@
     "band": "Especulativa",
     "state": "BREAKOUT",
     "published": true,
-    "outcomes": {}
+    "outcomes": {},
+    "entry_price_adjusted": 11.31
   },
   {
     "ticker": "INNV",
@@ -34265,7 +34382,8 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {}
+    "outcomes": {},
+    "entry_price_adjusted": 9.75
   },
   {
     "ticker": "EWTX",
@@ -34276,7 +34394,8 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {}
+    "outcomes": {},
+    "entry_price_adjusted": 44.849998
   },
   {
     "ticker": "ASTL",
@@ -34287,7 +34406,8 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {}
+    "outcomes": {},
+    "entry_price_adjusted": 4.62
   },
   {
     "ticker": "FSV",
@@ -34298,7 +34418,8 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {}
+    "outcomes": {},
+    "entry_price_adjusted": 157.220001
   },
   {
     "ticker": "WAY",
@@ -34309,7 +34430,8 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {}
+    "outcomes": {},
+    "entry_price_adjusted": 27.18
   },
   {
     "ticker": "IA",
@@ -34320,13 +34442,182 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {}
+    "outcomes": {},
+    "entry_price_adjusted": 20.190001
   },
   {
     "ticker": "IMMR",
     "signal_date": "2026-12-10",
     "signal_price": 7.079999923706055,
     "score": 18.7,
+    "band": null,
+    "state": null,
+    "published": false,
+    "reject_reason": "quality_score",
+    "outcomes": {},
+    "entry_price_adjusted": 6.93
+  },
+  {
+    "ticker": "RTAC",
+    "signal_date": "2026-12-11",
+    "signal_price": 10.539999961853027,
+    "score": 65.6,
+    "band": "Moderada",
+    "state": "RETEST",
+    "published": true,
+    "outcomes": {}
+  },
+  {
+    "ticker": "CZR",
+    "signal_date": "2026-12-11",
+    "signal_price": 29.420000076293945,
+    "score": 63.3,
+    "band": "Moderada",
+    "state": "RETEST",
+    "published": true,
+    "outcomes": {}
+  },
+  {
+    "ticker": "CEPF",
+    "signal_date": "2026-12-11",
+    "signal_price": 10.359999656677246,
+    "score": 55.5,
+    "band": "Moderada",
+    "state": "RETEST",
+    "published": true,
+    "outcomes": {}
+  },
+  {
+    "ticker": "MNKD",
+    "signal_date": "2026-12-11",
+    "signal_price": 4.099999904632568,
+    "score": 52.4,
+    "band": "Especulativa",
+    "state": "BREAKOUT",
+    "published": true,
+    "outcomes": {}
+  },
+  {
+    "ticker": "SBRA",
+    "signal_date": "2026-12-11",
+    "signal_price": 21.809999465942383,
+    "score": 50.5,
+    "band": "Especulativa",
+    "state": "RETEST",
+    "published": true,
+    "outcomes": {}
+  },
+  {
+    "ticker": "TUSK",
+    "signal_date": "2026-12-11",
+    "signal_price": 3.180000066757202,
+    "score": 45.4,
+    "band": "Especulativa",
+    "state": "BREAKOUT",
+    "published": true,
+    "outcomes": {}
+  },
+  {
+    "ticker": "MGRC",
+    "signal_date": "2026-12-11",
+    "signal_price": 123.62000274658203,
+    "score": 44.6,
+    "band": "Especulativa",
+    "state": "RETEST",
+    "published": true,
+    "outcomes": {}
+  },
+  {
+    "ticker": "PLBL",
+    "signal_date": "2026-12-11",
+    "signal_price": 7.880000114440918,
+    "score": 40.4,
+    "band": "Especulativa",
+    "state": "BREAKOUT",
+    "published": true,
+    "outcomes": {}
+  },
+  {
+    "ticker": "PERI",
+    "signal_date": "2026-12-11",
+    "signal_price": 11.3100004196167,
+    "score": 37.7,
+    "band": "Especulativa",
+    "state": "BREAKOUT",
+    "published": true,
+    "outcomes": {}
+  },
+  {
+    "ticker": "DSAC",
+    "signal_date": "2026-12-11",
+    "signal_price": 10.119999885559082,
+    "score": 26.6,
+    "band": null,
+    "state": null,
+    "published": false,
+    "reject_reason": "quality_score",
+    "outcomes": {}
+  },
+  {
+    "ticker": "INNV",
+    "signal_date": "2026-12-11",
+    "signal_price": 9.75,
+    "score": 34.9,
+    "band": null,
+    "state": null,
+    "published": false,
+    "reject_reason": "quality_score",
+    "outcomes": {}
+  },
+  {
+    "ticker": "EWTX",
+    "signal_date": "2026-12-11",
+    "signal_price": 44.849998474121094,
+    "score": 29.2,
+    "band": null,
+    "state": null,
+    "published": false,
+    "reject_reason": "quality_score",
+    "outcomes": {}
+  },
+  {
+    "ticker": "ASTL",
+    "signal_date": "2026-12-11",
+    "signal_price": 4.619999885559082,
+    "score": 14.4,
+    "band": null,
+    "state": null,
+    "published": false,
+    "reject_reason": "quality_score",
+    "outcomes": {}
+  },
+  {
+    "ticker": "FSV",
+    "signal_date": "2026-12-11",
+    "signal_price": 157.22000122070312,
+    "score": 14.7,
+    "band": null,
+    "state": null,
+    "published": false,
+    "reject_reason": "quality_score",
+    "outcomes": {}
+  },
+  {
+    "ticker": "WAY",
+    "signal_date": "2026-12-11",
+    "signal_price": 27.18000030517578,
+    "score": 0,
+    "band": null,
+    "state": null,
+    "published": false,
+    "reject_reason": "quality_score",
+    "outcomes": {}
+  },
+  {
+    "ticker": "IA",
+    "signal_date": "2026-12-11",
+    "signal_price": 20.190000534057617,
+    "score": 24.3,
     "band": null,
     "state": null,
     "published": false,
