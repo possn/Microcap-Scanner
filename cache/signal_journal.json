@@ -32318,6 +32318,11 @@
         "return_pct": 0.24,
         "max_gain_pct": 6.81,
         "max_drawdown_pct": -2.19
+      },
+      "10": {
+        "return_pct": 2.19,
+        "max_gain_pct": 6.81,
+        "max_drawdown_pct": -3.41
       }
     },
     "entry_price_adjusted": 4.11
@@ -32334,6 +32339,11 @@
       "5": {
         "return_pct": 0.09,
         "max_gain_pct": 0.35,
+        "max_drawdown_pct": -1.06
+      },
+      "10": {
+        "return_pct": 3.36,
+        "max_gain_pct": 4.25,
         "max_drawdown_pct": -1.06
       }
     },
@@ -32352,6 +32362,11 @@
         "return_pct": 7.62,
         "max_gain_pct": 12.25,
         "max_drawdown_pct": 0.0
+      },
+      "10": {
+        "return_pct": -0.33,
+        "max_gain_pct": 14.24,
+        "max_drawdown_pct": -4.97
       }
     },
     "entry_price_adjusted": 3.02
@@ -32369,6 +32384,11 @@
         "return_pct": 1.68,
         "max_gain_pct": 14.55,
         "max_drawdown_pct": -2.85
+      },
+      "10": {
+        "return_pct": 1.55,
+        "max_gain_pct": 14.55,
+        "max_drawdown_pct": -3.23
       }
     },
     "entry_price_adjusted": 7.73
@@ -32385,6 +32405,11 @@
       "5": {
         "return_pct": 4.35,
         "max_gain_pct": 5.58,
+        "max_drawdown_pct": -0.39
+      },
+      "10": {
+        "return_pct": 3.64,
+        "max_gain_pct": 5.92,
         "max_drawdown_pct": -0.39
       }
     },
@@ -32404,6 +32429,11 @@
         "return_pct": -45.3,
         "max_gain_pct": -21.37,
         "max_drawdown_pct": -45.3
+      },
+      "10": {
+        "return_pct": -50.43,
+        "max_gain_pct": -21.37,
+        "max_drawdown_pct": -55.56
       }
     },
     "entry_price_adjusted": 1.17
@@ -32422,6 +32452,11 @@
         "return_pct": -3.42,
         "max_gain_pct": 3.97,
         "max_drawdown_pct": -5.07
+      },
+      "10": {
+        "return_pct": -6.48,
+        "max_gain_pct": 3.97,
+        "max_drawdown_pct": -7.87
       }
     },
     "entry_price_adjusted": 48.009998
@@ -32440,6 +32475,11 @@
         "return_pct": -1.55,
         "max_gain_pct": 3.69,
         "max_drawdown_pct": -4.27
+      },
+      "10": {
+        "return_pct": -13.01,
+        "max_gain_pct": 3.69,
+        "max_drawdown_pct": -15.13
       }
     },
     "entry_price_adjusted": 5.15
@@ -32458,6 +32498,11 @@
         "return_pct": -10.02,
         "max_gain_pct": 0.5,
         "max_drawdown_pct": -13.12
+      },
+      "10": {
+        "return_pct": -9.78,
+        "max_gain_pct": 0.5,
+        "max_drawdown_pct": -16.21
       }
     },
     "entry_price_adjusted": 8.08
@@ -32476,6 +32521,11 @@
         "return_pct": -0.16,
         "max_gain_pct": 2.89,
         "max_drawdown_pct": -1.62
+      },
+      "10": {
+        "return_pct": -1.67,
+        "max_gain_pct": 2.89,
+        "max_drawdown_pct": -2.02
       }
     },
     "entry_price_adjusted": 159.729996
@@ -32494,6 +32544,11 @@
         "return_pct": 1.45,
         "max_gain_pct": 2.42,
         "max_drawdown_pct": -6.28
+      },
+      "10": {
+        "return_pct": -2.9,
+        "max_gain_pct": 5.8,
+        "max_drawdown_pct": -9.18
       }
     },
     "entry_price_adjusted": 2.07
@@ -32512,6 +32567,11 @@
         "return_pct": -6.58,
         "max_gain_pct": 3.49,
         "max_drawdown_pct": -13.9
+      },
+      "10": {
+        "return_pct": -12.27,
+        "max_gain_pct": 3.49,
+        "max_drawdown_pct": -14.02
       }
     },
     "entry_price_adjusted": 17.77
@@ -32530,6 +32590,11 @@
         "return_pct": -5.09,
         "max_gain_pct": 3.87,
         "max_drawdown_pct": -6.14
+      },
+      "10": {
+        "return_pct": -10.83,
+        "max_gain_pct": 3.87,
+        "max_drawdown_pct": -10.87
       }
     },
     "entry_price_adjusted": 126.260002
@@ -32548,6 +32613,11 @@
         "return_pct": 1.83,
         "max_gain_pct": 4.93,
         "max_drawdown_pct": -3.83
+      },
+      "10": {
+        "return_pct": -1.57,
+        "max_gain_pct": 4.95,
+        "max_drawdown_pct": -3.83
       }
     },
     "entry_price_adjusted": 27.389999
@@ -32565,6 +32635,11 @@
       "5": {
         "return_pct": 1.64,
         "max_gain_pct": 5.22,
+        "max_drawdown_pct": -0.82
+      },
+      "10": {
+        "return_pct": 4.71,
+        "max_gain_pct": 11.78,
         "max_drawdown_pct": -0.82
       }
     },
@@ -32600,6 +32675,11 @@
         "return_pct": 0.78,
         "max_gain_pct": 0.9,
         "max_drawdown_pct": -0.39
+      },
+      "10": {
+        "return_pct": 0.55,
+        "max_gain_pct": 1.3,
+        "max_drawdown_pct": -0.39
       }
     },
     "entry_price_adjusted": 29.32
@@ -32616,6 +32696,11 @@
       "5": {
         "return_pct": 4.72,
         "max_gain_pct": 6.82,
+        "max_drawdown_pct": 0.14
+      },
+      "10": {
+        "return_pct": 5.91,
+        "max_gain_pct": 6.99,
         "max_drawdown_pct": 0.14
       }
     },
@@ -32634,6 +32719,11 @@
         "return_pct": 1.31,
         "max_gain_pct": 2.55,
         "max_drawdown_pct": -0.57
+      },
+      "10": {
+        "return_pct": 1.76,
+        "max_gain_pct": 3.35,
+        "max_drawdown_pct": -0.57
       }
     },
     "entry_price_adjusted": 110.239998
@@ -32651,6 +32741,11 @@
         "return_pct": -0.77,
         "max_gain_pct": 1.66,
         "max_drawdown_pct": -2.02
+      },
+      "10": {
+        "return_pct": -4.46,
+        "max_gain_pct": 2.08,
+        "max_drawdown_pct": -4.78
       }
     },
     "entry_price_adjusted": 126.559998
@@ -32667,6 +32762,11 @@
       "5": {
         "return_pct": 0.98,
         "max_gain_pct": 1.16,
+        "max_drawdown_pct": -0.36
+      },
+      "10": {
+        "return_pct": 3.7,
+        "max_gain_pct": 4.99,
         "max_drawdown_pct": -0.36
       }
     },
@@ -32685,6 +32785,11 @@
         "return_pct": -1.45,
         "max_gain_pct": 6.3,
         "max_drawdown_pct": -2.18
+      },
+      "10": {
+        "return_pct": 1.57,
+        "max_gain_pct": 6.3,
+        "max_drawdown_pct": -3.87
       }
     },
     "entry_price_adjusted": 4.13
@@ -32702,6 +32807,11 @@
         "return_pct": 0.88,
         "max_gain_pct": 10.96,
         "max_drawdown_pct": -5.89
+      },
+      "10": {
+        "return_pct": -3.26,
+        "max_gain_pct": 10.96,
+        "max_drawdown_pct": -6.27
       }
     },
     "entry_price_adjusted": 7.98
@@ -32719,6 +32829,11 @@
         "return_pct": 1.19,
         "max_gain_pct": 2.68,
         "max_drawdown_pct": -8.93
+      },
+      "10": {
+        "return_pct": -6.99,
+        "max_gain_pct": 3.13,
+        "max_drawdown_pct": -9.06
       }
     },
     "entry_price_adjusted": 16.799999
@@ -32737,6 +32852,11 @@
         "return_pct": -24.0,
         "max_gain_pct": 22.67,
         "max_drawdown_pct": -25.33
+      },
+      "10": {
+        "return_pct": -14.09,
+        "max_gain_pct": 22.67,
+        "max_drawdown_pct": -30.67
       }
     },
     "entry_price_adjusted": 0.75
@@ -32755,6 +32875,11 @@
         "return_pct": -5.02,
         "max_gain_pct": 2.47,
         "max_drawdown_pct": -10.93
+      },
+      "10": {
+        "return_pct": -9.14,
+        "max_gain_pct": 2.47,
+        "max_drawdown_pct": -14.16
       }
     },
     "entry_price_adjusted": 2.79
@@ -32773,6 +32898,11 @@
         "return_pct": 6.15,
         "max_gain_pct": 9.71,
         "max_drawdown_pct": -0.32
+      },
+      "10": {
+        "return_pct": -1.62,
+        "max_gain_pct": 11.65,
+        "max_drawdown_pct": -7.12
       }
     },
     "entry_price_adjusted": 3.09
@@ -32791,6 +32921,11 @@
         "return_pct": -7.05,
         "max_gain_pct": 3.75,
         "max_drawdown_pct": -7.19
+      },
+      "10": {
+        "return_pct": -7.71,
+        "max_gain_pct": 3.75,
+        "max_drawdown_pct": -8.06
       }
     },
     "entry_price_adjusted": 48.110001
@@ -32809,6 +32944,11 @@
         "return_pct": -4.77,
         "max_gain_pct": 1.91,
         "max_drawdown_pct": -5.92
+      },
+      "10": {
+        "return_pct": -14.89,
+        "max_gain_pct": 1.91,
+        "max_drawdown_pct": -16.58
       }
     },
     "entry_price_adjusted": 5.24
@@ -32827,6 +32967,11 @@
         "return_pct": -4.38,
         "max_gain_pct": 1.54,
         "max_drawdown_pct": -9.65
+      },
+      "10": {
+        "return_pct": -8.24,
+        "max_gain_pct": 1.54,
+        "max_drawdown_pct": -12.87
       }
     },
     "entry_price_adjusted": 7.77
@@ -32845,6 +32990,11 @@
         "return_pct": 0.8,
         "max_gain_pct": 3.16,
         "max_drawdown_pct": -1.36
+      },
+      "10": {
+        "return_pct": -2.5,
+        "max_gain_pct": 3.16,
+        "max_drawdown_pct": -2.71
       }
     },
     "entry_price_adjusted": 159.309998
@@ -32863,6 +33013,11 @@
         "return_pct": 2.49,
         "max_gain_pct": 8.96,
         "max_drawdown_pct": -3.48
+      },
+      "10": {
+        "return_pct": -3.23,
+        "max_gain_pct": 8.96,
+        "max_drawdown_pct": -6.47
       }
     },
     "entry_price_adjusted": 2.01
@@ -32879,6 +33034,11 @@
     "outcomes": {
       "5": {
         "return_pct": 3.83,
+        "max_gain_pct": 6.0,
+        "max_drawdown_pct": -2.88
+      },
+      "10": {
+        "return_pct": -1.95,
         "max_gain_pct": 6.0,
         "max_drawdown_pct": -2.88
       }
@@ -32899,6 +33059,11 @@
         "return_pct": -1.19,
         "max_gain_pct": 2.14,
         "max_drawdown_pct": -2.34
+      },
+      "10": {
+        "return_pct": 0.84,
+        "max_gain_pct": 8.5,
+        "max_drawdown_pct": -2.34
       }
     },
     "entry_price_adjusted": 20.120001
@@ -32916,6 +33081,11 @@
       "5": {
         "return_pct": 1.67,
         "max_gain_pct": 3.01,
+        "max_drawdown_pct": -0.57
+      },
+      "10": {
+        "return_pct": 1.51,
+        "max_gain_pct": 3.34,
         "max_drawdown_pct": -0.57
       }
     },
@@ -33840,7 +34010,13 @@
     "band": "Moderada",
     "state": "RETEST",
     "published": true,
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": 0.0,
+        "max_gain_pct": 0.09,
+        "max_drawdown_pct": -0.09
+      }
+    },
     "entry_price_adjusted": 10.54
   },
   {
@@ -33851,7 +34027,13 @@
     "band": "Moderada",
     "state": "RETEST",
     "published": true,
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": -0.14,
+        "max_gain_pct": 0.85,
+        "max_drawdown_pct": -0.34
+      }
+    },
     "entry_price_adjusted": 29.450001
   },
   {
@@ -33862,7 +34044,13 @@
     "band": "Moderada",
     "state": "RETEST",
     "published": true,
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": 0.0,
+        "max_gain_pct": 0.29,
+        "max_drawdown_pct": -0.1
+      }
+    },
     "entry_price_adjusted": 10.37
   },
   {
@@ -33873,7 +34061,13 @@
     "band": "Especulativa",
     "state": "RETEST",
     "published": true,
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": 0.05,
+        "max_gain_pct": 0.14,
+        "max_drawdown_pct": -0.14
+      }
+    },
     "entry_price_adjusted": 10.505
   },
   {
@@ -33884,7 +34078,13 @@
     "band": "Especulativa",
     "state": "RETEST",
     "published": true,
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": 1.94,
+        "max_gain_pct": 3.4,
+        "max_drawdown_pct": -3.64
+      }
+    },
     "entry_price_adjusted": 4.12
   },
   {
@@ -33895,7 +34095,13 @@
     "band": "Especulativa",
     "state": "RETEST",
     "published": true,
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": -0.27,
+        "max_gain_pct": -0.04,
+        "max_drawdown_pct": -2.51
+      }
+    },
     "entry_price_adjusted": 22.27
   },
   {
@@ -33906,7 +34112,13 @@
     "band": "Especulativa",
     "state": "RETEST",
     "published": true,
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": -2.82,
+        "max_gain_pct": 3.35,
+        "max_drawdown_pct": -2.92
+      }
+    },
     "entry_price_adjusted": 125.0
   },
   {
@@ -33917,7 +34129,13 @@
     "band": "Especulativa",
     "state": "BREAKOUT",
     "published": true,
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": -0.13,
+        "max_gain_pct": 4.2,
+        "max_drawdown_pct": -4.83
+      }
+    },
     "entry_price_adjusted": 7.86
   },
   {
@@ -33928,7 +34146,13 @@
     "band": "Especulativa",
     "state": "BREAKOUT",
     "published": true,
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": 3.27,
+        "max_gain_pct": 4.16,
+        "max_drawdown_pct": -0.71
+      }
+    },
     "entry_price_adjusted": 11.31
   },
   {
@@ -33940,7 +34164,13 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": -20.94,
+        "max_gain_pct": -0.09,
+        "max_drawdown_pct": -27.19
+      }
+    },
     "entry_price_adjusted": 3.2
   },
   {
@@ -33952,7 +34182,13 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": -7.38,
+        "max_gain_pct": 6.15,
+        "max_drawdown_pct": -11.69
+      }
+    },
     "entry_price_adjusted": 3.25
   },
   {
@@ -33964,7 +34200,13 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": -3.48,
+        "max_gain_pct": 5.52,
+        "max_drawdown_pct": -7.87
+      }
+    },
     "entry_price_adjusted": 9.78
   },
   {
@@ -33976,7 +34218,13 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": -3.17,
+        "max_gain_pct": 1.34,
+        "max_drawdown_pct": -4.62
+      }
+    },
     "entry_price_adjusted": 46.369999
   },
   {
@@ -33988,7 +34236,13 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": -11.64,
+        "max_gain_pct": 1.58,
+        "max_drawdown_pct": -13.79
+      }
+    },
     "entry_price_adjusted": 5.07
   },
   {
@@ -34000,7 +34254,13 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": -1.5,
+        "max_gain_pct": 1.59,
+        "max_drawdown_pct": -1.86
+      }
+    },
     "entry_price_adjusted": 159.470001
   },
   {
@@ -34012,7 +34272,13 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": -3.33,
+        "max_gain_pct": 3.07,
+        "max_drawdown_pct": -5.02
+      }
+    },
     "entry_price_adjusted": 27.889999
   },
   {
@@ -34024,7 +34290,13 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": 3.02,
+        "max_gain_pct": 9.97,
+        "max_drawdown_pct": -1.01
+      }
+    },
     "entry_price_adjusted": 19.85
   },
   {
@@ -34036,7 +34308,13 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": -5.28,
+        "max_gain_pct": 3.61,
+        "max_drawdown_pct": -7.87
+      }
+    },
     "entry_price_adjusted": 10.8
   },
   {
@@ -34058,7 +34336,13 @@
     "band": "Moderada",
     "state": "RETEST",
     "published": true,
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": -0.24,
+        "max_gain_pct": 0.51,
+        "max_drawdown_pct": -0.68
+      }
+    },
     "entry_price_adjusted": 29.549999
   },
   {
@@ -34069,7 +34353,13 @@
     "band": "Especulativa",
     "state": "RETEST",
     "published": true,
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": 0.05,
+        "max_gain_pct": 0.19,
+        "max_drawdown_pct": 0.0
+      }
+    },
     "entry_price_adjusted": 10.36
   },
   {
@@ -34080,7 +34370,13 @@
     "band": "Especulativa",
     "state": "BREAKOUT",
     "published": true,
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": 3.07,
+        "max_gain_pct": 4.67,
+        "max_drawdown_pct": -2.46
+      }
+    },
     "entry_price_adjusted": 4.07
   },
   {
@@ -34091,7 +34387,13 @@
     "band": "Especulativa",
     "state": "RETEST",
     "published": true,
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": 0.19,
+        "max_gain_pct": 0.24,
+        "max_drawdown_pct": -0.1
+      }
+    },
     "entry_price_adjusted": 10.5
   },
   {
@@ -34102,7 +34404,13 @@
     "band": "Especulativa",
     "state": "RETEST",
     "published": true,
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": 1.14,
+        "max_gain_pct": 2.16,
+        "max_drawdown_pct": -1.14
+      }
+    },
     "entry_price_adjusted": 21.959999
   },
   {
@@ -34113,7 +34421,13 @@
     "band": "Especulativa",
     "state": "RETEST",
     "published": true,
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": -3.72,
+        "max_gain_pct": 2.87,
+        "max_drawdown_pct": -4.03
+      }
+    },
     "entry_price_adjusted": 125.580002
   },
   {
@@ -34124,7 +34438,13 @@
     "band": "Especulativa",
     "state": "RETEST",
     "published": true,
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": -7.32,
+        "max_gain_pct": 5.18,
+        "max_drawdown_pct": -12.5
+      }
+    },
     "entry_price_adjusted": 3.28
   },
   {
@@ -34135,7 +34455,13 @@
     "band": "Especulativa",
     "state": "BREAKOUT",
     "published": true,
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": -4.1,
+        "max_gain_pct": 1.74,
+        "max_drawdown_pct": -7.08
+      }
+    },
     "entry_price_adjusted": 8.05
   },
   {
@@ -34146,7 +34472,13 @@
     "band": "Especulativa",
     "state": "BREAKOUT",
     "published": true,
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": 2.69,
+        "max_gain_pct": 3.97,
+        "max_drawdown_pct": -0.88
+      }
+    },
     "entry_price_adjusted": 11.33
   },
   {
@@ -34158,7 +34490,13 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": -11.58,
+        "max_gain_pct": 2.36,
+        "max_drawdown_pct": -15.58
+      }
+    },
     "entry_price_adjusted": 2.76
   },
   {
@@ -34170,7 +34508,13 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": -1.55,
+        "max_gain_pct": 6.61,
+        "max_drawdown_pct": -6.92
+      }
+    },
     "entry_price_adjusted": 9.68
   },
   {
@@ -34182,7 +34526,13 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": -0.72,
+        "max_gain_pct": 5.08,
+        "max_drawdown_pct": -1.1
+      }
+    },
     "entry_price_adjusted": 44.720001
   },
   {
@@ -34194,7 +34544,13 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": -10.62,
+        "max_gain_pct": 1.9,
+        "max_drawdown_pct": -12.4
+      }
+    },
     "entry_price_adjusted": 4.99
   },
   {
@@ -34206,7 +34562,13 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": -3.28,
+        "max_gain_pct": 0.88,
+        "max_drawdown_pct": -3.47
+      }
+    },
     "entry_price_adjusted": 160.580002
   },
   {
@@ -34218,7 +34580,13 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": -5.58,
+        "max_gain_pct": 1.94,
+        "max_drawdown_pct": -8.74
+      }
+    },
     "entry_price_adjusted": 2.06
   },
   {
@@ -34230,7 +34598,13 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": -5.58,
+        "max_gain_pct": 1.35,
+        "max_drawdown_pct": -5.93
+      }
+    },
     "entry_price_adjusted": 28.16
   },
   {
@@ -34242,7 +34616,13 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": 2.06,
+        "max_gain_pct": 9.81,
+        "max_drawdown_pct": 0.1
+      }
+    },
     "entry_price_adjusted": 19.879999
   },
   {
@@ -34801,7 +35181,8 @@
     "band": "Moderada",
     "state": "RETEST",
     "published": true,
-    "outcomes": {}
+    "outcomes": {},
+    "entry_price_adjusted": 10.54
   },
   {
     "ticker": "CEPF",
@@ -34811,7 +35192,8 @@
     "band": "Moderada",
     "state": "RETEST",
     "published": true,
-    "outcomes": {}
+    "outcomes": {},
+    "entry_price_adjusted": 10.37
   },
   {
     "ticker": "MNKD",
@@ -34821,7 +35203,8 @@
     "band": "Especulativa",
     "state": "BREAKOUT",
     "published": true,
-    "outcomes": {}
+    "outcomes": {},
+    "entry_price_adjusted": 4.2
   },
   {
     "ticker": "SBRA",
@@ -34831,7 +35214,8 @@
     "band": "Especulativa",
     "state": "RETEST",
     "published": true,
-    "outcomes": {}
+    "outcomes": {},
+    "entry_price_adjusted": 22.209999
   },
   {
     "ticker": "BACC",
@@ -34841,7 +35225,8 @@
     "band": "Especulativa",
     "state": "RETEST",
     "published": true,
-    "outcomes": {}
+    "outcomes": {},
+    "entry_price_adjusted": 10.51
   },
   {
     "ticker": "MGRC",
@@ -34851,7 +35236,8 @@
     "band": "Especulativa",
     "state": "RETEST",
     "published": true,
-    "outcomes": {}
+    "outcomes": {},
+    "entry_price_adjusted": 121.480003
   },
   {
     "ticker": "PLBL",
@@ -34861,7 +35247,8 @@
     "band": "Especulativa",
     "state": "BREAKOUT",
     "published": true,
-    "outcomes": {}
+    "outcomes": {},
+    "entry_price_adjusted": 7.85
   },
   {
     "ticker": "PERI",
@@ -34871,7 +35258,8 @@
     "band": "Especulativa",
     "state": "BREAKOUT",
     "published": true,
-    "outcomes": {}
+    "outcomes": {},
+    "entry_price_adjusted": 11.68
   },
   {
     "ticker": "DSAC",
@@ -34882,7 +35270,8 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {}
+    "outcomes": {},
+    "entry_price_adjusted": 10.13
   },
   {
     "ticker": "EWTX",
@@ -34893,7 +35282,8 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {}
+    "outcomes": {},
+    "entry_price_adjusted": 44.900002
   },
   {
     "ticker": "ASTL",
@@ -34904,7 +35294,8 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {}
+    "outcomes": {},
+    "entry_price_adjusted": 4.48
   },
   {
     "ticker": "FSV",
@@ -34915,7 +35306,8 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {}
+    "outcomes": {},
+    "entry_price_adjusted": 157.070007
   },
   {
     "ticker": "EGHT",
@@ -34926,7 +35318,8 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {}
+    "outcomes": {},
+    "entry_price_adjusted": 2.01
   },
   {
     "ticker": "IA",
@@ -34937,7 +35330,8 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {}
+    "outcomes": {},
+    "entry_price_adjusted": 20.450001
   },
   {
     "ticker": "TUSK",
@@ -34948,6 +35342,164 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
+    "outcomes": {},
+    "entry_price_adjusted": 3.01
+  },
+  {
+    "ticker": "RTAC",
+    "signal_date": "2026-12-15",
+    "signal_price": 10.539999961853027,
+    "score": 65.5,
+    "band": "Moderada",
+    "state": "RETEST",
+    "published": true,
     "outcomes": {}
+  },
+  {
+    "ticker": "CZR",
+    "signal_date": "2026-12-15",
+    "signal_price": 29.479999542236328,
+    "score": 63.0,
+    "band": "Moderada",
+    "state": "RETEST",
+    "published": true,
+    "outcomes": {},
+    "entry_price_adjusted": 29.48
+  },
+  {
+    "ticker": "BACC",
+    "signal_date": "2026-12-15",
+    "signal_price": 10.520099639892578,
+    "score": 62.7,
+    "band": "Moderada",
+    "state": "RETEST",
+    "published": true,
+    "outcomes": {},
+    "entry_price_adjusted": 10.5201
+  },
+  {
+    "ticker": "CEPF",
+    "signal_date": "2026-12-15",
+    "signal_price": 10.364999771118164,
+    "score": 55.5,
+    "band": "Moderada",
+    "state": "RETEST",
+    "published": true,
+    "outcomes": {},
+    "entry_price_adjusted": 10.365
+  },
+  {
+    "ticker": "MNKD",
+    "signal_date": "2026-12-15",
+    "signal_price": 4.195000171661377,
+    "score": 52.1,
+    "band": "Especulativa",
+    "state": "RETEST",
+    "published": true,
+    "outcomes": {},
+    "entry_price_adjusted": 4.195
+  },
+  {
+    "ticker": "SBRA",
+    "signal_date": "2026-12-15",
+    "signal_price": 22.209999084472656,
+    "score": 50.7,
+    "band": "Especulativa",
+    "state": "RETEST",
+    "published": true,
+    "outcomes": {},
+    "entry_price_adjusted": 22.209999
+  },
+  {
+    "ticker": "MGRC",
+    "signal_date": "2026-12-15",
+    "signal_price": 120.91000366210938,
+    "score": 46.9,
+    "band": "Especulativa",
+    "state": "RETEST",
+    "published": true,
+    "outcomes": {},
+    "entry_price_adjusted": 120.910004
+  },
+  {
+    "ticker": "PERI",
+    "signal_date": "2026-12-15",
+    "signal_price": 11.635000228881836,
+    "score": 37.7,
+    "band": "Especulativa",
+    "state": "BREAKOUT",
+    "published": true,
+    "outcomes": {},
+    "entry_price_adjusted": 11.635
+  },
+  {
+    "ticker": "PLBL",
+    "signal_date": "2026-12-15",
+    "signal_price": 7.71999979019165,
+    "score": 37.1,
+    "band": "Especulativa",
+    "state": "BREAKOUT",
+    "published": true,
+    "outcomes": {},
+    "entry_price_adjusted": 7.72
+  },
+  {
+    "ticker": "DSAC",
+    "signal_date": "2026-12-15",
+    "signal_price": 10.130000114440918,
+    "score": 26.6,
+    "band": null,
+    "state": null,
+    "published": false,
+    "reject_reason": "quality_score",
+    "outcomes": {}
+  },
+  {
+    "ticker": "EWTX",
+    "signal_date": "2026-12-15",
+    "signal_price": 44.400001525878906,
+    "score": 32.5,
+    "band": null,
+    "state": null,
+    "published": false,
+    "reject_reason": "quality_score",
+    "outcomes": {},
+    "entry_price_adjusted": 44.400002
+  },
+  {
+    "ticker": "FSV",
+    "signal_date": "2026-12-15",
+    "signal_price": 155.32000732421875,
+    "score": 15.0,
+    "band": null,
+    "state": null,
+    "published": false,
+    "reject_reason": "quality_score",
+    "outcomes": {},
+    "entry_price_adjusted": 155.320007
+  },
+  {
+    "ticker": "IA",
+    "signal_date": "2026-12-15",
+    "signal_price": 20.290000915527344,
+    "score": 27.6,
+    "band": null,
+    "state": null,
+    "published": false,
+    "reject_reason": "quality_score",
+    "outcomes": {},
+    "entry_price_adjusted": 20.290001
+  },
+  {
+    "ticker": "IMMR",
+    "signal_date": "2026-12-15",
+    "signal_price": 7.30679988861084,
+    "score": 20.7,
+    "band": null,
+    "state": null,
+    "published": false,
+    "reject_reason": "quality_score",
+    "outcomes": {},
+    "entry_price_adjusted": 7.3068
   }
 ]
