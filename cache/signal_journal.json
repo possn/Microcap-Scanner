@@ -35501,5 +35501,150 @@
     "reject_reason": "quality_score",
     "outcomes": {},
     "entry_price_adjusted": 7.3068
+  },
+  {
+    "ticker": "RTAC",
+    "signal_date": "2026-12-16",
+    "signal_price": 10.539999961853027,
+    "score": 65.5,
+    "band": "Moderada",
+    "state": "RETEST",
+    "published": true,
+    "outcomes": {}
+  },
+  {
+    "ticker": "CZR",
+    "signal_date": "2026-12-16",
+    "signal_price": 29.40999984741211,
+    "score": 63.2,
+    "band": "Moderada",
+    "state": "RETEST",
+    "published": true,
+    "outcomes": {}
+  },
+  {
+    "ticker": "BACC",
+    "signal_date": "2026-12-16",
+    "signal_price": 10.510000228881836,
+    "score": 62.6,
+    "band": "Moderada",
+    "state": "RETEST",
+    "published": true,
+    "outcomes": {}
+  },
+  {
+    "ticker": "CEPF",
+    "signal_date": "2026-12-16",
+    "signal_price": 10.369999885559082,
+    "score": 55.6,
+    "band": "Moderada",
+    "state": "RETEST",
+    "published": true,
+    "outcomes": {}
+  },
+  {
+    "ticker": "SBRA",
+    "signal_date": "2026-12-16",
+    "signal_price": 22.209999084472656,
+    "score": 50.9,
+    "band": "Especulativa",
+    "state": "RETEST",
+    "published": true,
+    "outcomes": {}
+  },
+  {
+    "ticker": "MNKD",
+    "signal_date": "2026-12-16",
+    "signal_price": 4.199999809265137,
+    "score": 50.7,
+    "band": "Especulativa",
+    "state": "RETEST",
+    "published": true,
+    "outcomes": {}
+  },
+  {
+    "ticker": "MGRC",
+    "signal_date": "2026-12-16",
+    "signal_price": 121.4800033569336,
+    "score": 46.9,
+    "band": "Especulativa",
+    "state": "RETEST",
+    "published": true,
+    "outcomes": {}
+  },
+  {
+    "ticker": "PLBL",
+    "signal_date": "2026-12-16",
+    "signal_price": 7.849999904632568,
+    "score": 38.6,
+    "band": "Especulativa",
+    "state": "BREAKOUT",
+    "published": true,
+    "outcomes": {}
+  },
+  {
+    "ticker": "PERI",
+    "signal_date": "2026-12-16",
+    "signal_price": 11.680000305175781,
+    "score": 37.3,
+    "band": "Especulativa",
+    "state": "BREAKOUT",
+    "published": true,
+    "outcomes": {}
+  },
+  {
+    "ticker": "DSAC",
+    "signal_date": "2026-12-16",
+    "signal_price": 10.130000114440918,
+    "score": 26.6,
+    "band": null,
+    "state": null,
+    "published": false,
+    "reject_reason": "quality_score",
+    "outcomes": {}
+  },
+  {
+    "ticker": "EWTX",
+    "signal_date": "2026-12-16",
+    "signal_price": 44.900001525878906,
+    "score": 30.1,
+    "band": null,
+    "state": null,
+    "published": false,
+    "reject_reason": "quality_score",
+    "outcomes": {}
+  },
+  {
+    "ticker": "FSV",
+    "signal_date": "2026-12-16",
+    "signal_price": 157.07000732421875,
+    "score": 15.4,
+    "band": null,
+    "state": null,
+    "published": false,
+    "reject_reason": "quality_score",
+    "outcomes": {}
+  },
+  {
+    "ticker": "IA",
+    "signal_date": "2026-12-16",
+    "signal_price": 20.450000762939453,
+    "score": 26.1,
+    "band": null,
+    "state": null,
+    "published": false,
+    "reject_reason": "quality_score",
+    "outcomes": {}
+  },
+  {
+    "ticker": "IMMR",
+    "signal_date": "2026-12-16",
+    "signal_price": 7.090000152587891,
+    "score": 20.3,
+    "band": null,
+    "state": null,
+    "published": false,
+    "reject_reason": "quality_score",
+    "outcomes": {}
   }
 ]
