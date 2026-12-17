@@ -34325,7 +34325,13 @@
     "band": "Moderada",
     "state": "RETEST",
     "published": true,
-    "outcomes": {},
+    "outcomes": {
+      "5": {
+        "return_pct": -0.09,
+        "max_gain_pct": 0.0,
+        "max_drawdown_pct": -0.19
+      }
+    },
     "entry_price_adjusted": 10.55
   },
   {
@@ -35353,7 +35359,8 @@
     "band": "Moderada",
     "state": "RETEST",
     "published": true,
-    "outcomes": {}
+    "outcomes": {},
+    "entry_price_adjusted": 10.54
   },
   {
     "ticker": "CZR",
@@ -35364,7 +35371,7 @@
     "state": "RETEST",
     "published": true,
     "outcomes": {},
-    "entry_price_adjusted": 29.48
+    "entry_price_adjusted": 29.379999
   },
   {
     "ticker": "BACC",
@@ -35375,7 +35382,7 @@
     "state": "RETEST",
     "published": true,
     "outcomes": {},
-    "entry_price_adjusted": 10.5201
+    "entry_price_adjusted": 10.52
   },
   {
     "ticker": "CEPF",
@@ -35386,7 +35393,7 @@
     "state": "RETEST",
     "published": true,
     "outcomes": {},
-    "entry_price_adjusted": 10.365
+    "entry_price_adjusted": 10.38
   },
   {
     "ticker": "MNKD",
@@ -35397,7 +35404,7 @@
     "state": "RETEST",
     "published": true,
     "outcomes": {},
-    "entry_price_adjusted": 4.195
+    "entry_price_adjusted": 4.09
   },
   {
     "ticker": "SBRA",
@@ -35408,7 +35415,7 @@
     "state": "RETEST",
     "published": true,
     "outcomes": {},
-    "entry_price_adjusted": 22.209999
+    "entry_price_adjusted": 21.75
   },
   {
     "ticker": "MGRC",
@@ -35419,7 +35426,7 @@
     "state": "RETEST",
     "published": true,
     "outcomes": {},
-    "entry_price_adjusted": 120.910004
+    "entry_price_adjusted": 119.230003
   },
   {
     "ticker": "PERI",
@@ -35430,7 +35437,7 @@
     "state": "BREAKOUT",
     "published": true,
     "outcomes": {},
-    "entry_price_adjusted": 11.635
+    "entry_price_adjusted": 11.67
   },
   {
     "ticker": "PLBL",
@@ -35441,7 +35448,7 @@
     "state": "BREAKOUT",
     "published": true,
     "outcomes": {},
-    "entry_price_adjusted": 7.72
+    "entry_price_adjusted": 7.67
   },
   {
     "ticker": "DSAC",
@@ -35452,7 +35459,8 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {}
+    "outcomes": {},
+    "entry_price_adjusted": 10.13
   },
   {
     "ticker": "EWTX",
@@ -35464,7 +35472,7 @@
     "published": false,
     "reject_reason": "quality_score",
     "outcomes": {},
-    "entry_price_adjusted": 44.400002
+    "entry_price_adjusted": 43.91
   },
   {
     "ticker": "FSV",
@@ -35476,7 +35484,7 @@
     "published": false,
     "reject_reason": "quality_score",
     "outcomes": {},
-    "entry_price_adjusted": 155.320007
+    "entry_price_adjusted": 154.419998
   },
   {
     "ticker": "IA",
@@ -35488,7 +35496,7 @@
     "published": false,
     "reject_reason": "quality_score",
     "outcomes": {},
-    "entry_price_adjusted": 20.290001
+    "entry_price_adjusted": 19.85
   },
   {
     "ticker": "IMMR",
@@ -35500,7 +35508,7 @@
     "published": false,
     "reject_reason": "quality_score",
     "outcomes": {},
-    "entry_price_adjusted": 7.3068
+    "entry_price_adjusted": 7.72
   },
   {
     "ticker": "RTAC",
@@ -35601,7 +35609,8 @@
     "state": null,
     "published": false,
     "reject_reason": "quality_score",
-    "outcomes": {}
+    "outcomes": {},
+    "entry_price_adjusted": 10.13
   },
   {
     "ticker": "EWTX",
@@ -35640,6 +35649,152 @@
     "ticker": "IMMR",
     "signal_date": "2026-12-16",
     "signal_price": 7.090000152587891,
+    "score": 20.3,
+    "band": null,
+    "state": null,
+    "published": false,
+    "reject_reason": "quality_score",
+    "outcomes": {}
+  },
+  {
+    "ticker": "RTAC",
+    "signal_date": "2026-12-17",
+    "signal_price": 10.539999961853027,
+    "score": 65.7,
+    "band": "Moderada",
+    "state": "RETEST",
+    "published": true,
+    "outcomes": {}
+  },
+  {
+    "ticker": "BACC",
+    "signal_date": "2026-12-17",
+    "signal_price": 10.520000457763672,
+    "score": 63.0,
+    "band": "Moderada",
+    "state": "RETEST",
+    "published": true,
+    "outcomes": {}
+  },
+  {
+    "ticker": "CEPF",
+    "signal_date": "2026-12-17",
+    "signal_price": 10.380000114440918,
+    "score": 55.9,
+    "band": "Moderada",
+    "state": "RETEST",
+    "published": true,
+    "outcomes": {}
+  },
+  {
+    "ticker": "MNKD",
+    "signal_date": "2026-12-17",
+    "signal_price": 4.090000152587891,
+    "score": 54.9,
+    "band": "Especulativa",
+    "state": "BREAKOUT",
+    "published": true,
+    "outcomes": {}
+  },
+  {
+    "ticker": "SBRA",
+    "signal_date": "2026-12-17",
+    "signal_price": 21.75,
+    "score": 52.1,
+    "band": "Especulativa",
+    "state": "RETEST",
+    "published": true,
+    "outcomes": {}
+  },
+  {
+    "ticker": "MGRC",
+    "signal_date": "2026-12-17",
+    "signal_price": 119.2300033569336,
+    "score": 47.8,
+    "band": "Especulativa",
+    "state": "RETEST",
+    "published": true,
+    "outcomes": {}
+  },
+  {
+    "ticker": "PERI",
+    "signal_date": "2026-12-17",
+    "signal_price": 11.670000076293945,
+    "score": 38.0,
+    "band": "Especulativa",
+    "state": "BREAKOUT",
+    "published": true,
+    "outcomes": {}
+  },
+  {
+    "ticker": "PLBL",
+    "signal_date": "2026-12-17",
+    "signal_price": 7.670000076293945,
+    "score": 37.5,
+    "band": "Especulativa",
+    "state": "BREAKOUT",
+    "published": true,
+    "outcomes": {}
+  },
+  {
+    "ticker": "DSAC",
+    "signal_date": "2026-12-17",
+    "signal_price": 10.130000114440918,
+    "score": 26.8,
+    "band": null,
+    "state": null,
+    "published": false,
+    "reject_reason": "quality_score",
+    "outcomes": {}
+  },
+  {
+    "ticker": "EWTX",
+    "signal_date": "2026-12-17",
+    "signal_price": 43.90999984741211,
+    "score": 34.2,
+    "band": null,
+    "state": null,
+    "published": false,
+    "reject_reason": "quality_score",
+    "outcomes": {}
+  },
+  {
+    "ticker": "FSV",
+    "signal_date": "2026-12-17",
+    "signal_price": 154.4199981689453,
+    "score": 15.9,
+    "band": null,
+    "state": null,
+    "published": false,
+    "reject_reason": "quality_score",
+    "outcomes": {}
+  },
+  {
+    "ticker": "IA",
+    "signal_date": "2026-12-17",
+    "signal_price": 19.850000381469727,
+    "score": 27.4,
+    "band": null,
+    "state": null,
+    "published": false,
+    "reject_reason": "quality_score",
+    "outcomes": {}
+  },
+  {
+    "ticker": "TUSK",
+    "signal_date": "2026-12-17",
+    "signal_price": 3.109999895095825,
+    "score": 19.5,
+    "band": null,
+    "state": null,
+    "published": false,
+    "reject_reason": "quality_score",
+    "outcomes": {}
+  },
+  {
+    "ticker": "IMMR",
+    "signal_date": "2026-12-17",
+    "signal_price": 7.71999979019165,
     "score": 20.3,
     "band": null,
     "state": null,
